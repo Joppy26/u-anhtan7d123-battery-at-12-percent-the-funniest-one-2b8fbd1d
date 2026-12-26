@@ -4,7 +4,7 @@
 import os
 from pathlib import Path
 
-ENTRY = "12% isn't empty, it's me clocking out before you turn me into a flashlight, GPS, and bad-decision machine."
+ENTRY = "12% isn't empty, I'm clocking out before you make me a flashlight, open 47 tabs, and text your ex at 2 a.m."
 
 
 def main() -> None:

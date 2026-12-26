@@ -10,7 +10,7 @@ Bounty: https://make.fun/bounty/u-anhtan7d123-battery-at-12-percent-the-funniest
 
 A deterministic one-line entry in the voice of a phone battery quitting at 12 percent:
 
-> 12% isn't empty, it's me clocking out before you turn me into a flashlight, GPS, and bad-decision machine.
+> 12% isn't empty, I'm clocking out before you make me a flashlight, open 47 tabs, and text your ex at 2 a.m.
 
 ## Run
 
